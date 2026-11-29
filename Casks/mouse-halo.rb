@@ -1,6 +1,6 @@
 cask "mouse-halo" do
-  version "0.2.4"
-  sha256 "6605fb0556c9700fe9f659b24bf632ec25e44190af03605d04eb8e7835cc1ea4"
+  version "0.3.0"
+  sha256 "bc16e48ec23906a82e2b8792be48379ecfb50bd1239d1c47182f3b2ef08676d3"
 
   url "https://k386.sub.jp/shared/api/dl.php?app=mousehalo&file=Mouse-Halo-#{version}.dmg"
   name "Mouse Halo"
