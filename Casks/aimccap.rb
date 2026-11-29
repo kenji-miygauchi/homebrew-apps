@@ -1,6 +1,6 @@
 cask "aimccap" do
-  version "0.4.0"
-  sha256 "5ef03fb94ba0846e7e5c3a53942de9b422d0669bfaafe8364b82610ea26a5523"
+  version "0.5.0"
+  sha256 "c25833d2d447ae2d950998c213674a990b0bbf36e4814f6b3d01af1980bfbabc"
 
   url "https://k386.sub.jp/shared/api/dl.php?app=aimccap&file=AIMCCap-#{version}.dmg"
   name "AIMCCap"
