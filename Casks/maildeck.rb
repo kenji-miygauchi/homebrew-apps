@@ -1,6 +1,6 @@
 cask "maildeck" do
-  version "1.3.7"
-  sha256 "f6f1d119e749051a39ce50ed28973e39f1a43ed1972bc641c4a30f809bf0a12c"
+  version "1.4.0"
+  sha256 "f6de969f7e98881beb869f0f7a21d7595eb7246a22799ca7634050fabccd85cc"
 
   url "https://k386.sub.jp/shared/api/dl.php?app=maildeck&file=MailDeck-#{version}.dmg"
   name "MailDeck"
