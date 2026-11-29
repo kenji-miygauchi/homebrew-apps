@@ -27,7 +27,7 @@ brew install --cask whisper-local
 
 ## English
 
-A Homebrew tap for [K386 Apps](https://k386.sub.jp/en/), free macOS apps by independent developer K386 (Japan). All apps are free, with no ads, no paid tiers and no account. Each cask downloads an Apple-notarized DMG from the official site, k386.sub.jp. Most app interfaces are in Japanese; every app has an English overview page.
+A Homebrew tap for [K386 Apps](https://k386.sub.jp/en/), free macOS apps by independent developer K386 (Japan). All apps are free, with no ads, no paid tiers and no account. Each cask downloads an Apple-notarized DMG from the official site, k386.sub.jp. Most apps can switch their interface between English and Japanese (the ones made for Japanese content stay Japanese); every app has an English overview page.
 
 ```sh
 brew tap kenji-miygauchi/apps
