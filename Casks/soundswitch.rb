@@ -1,6 +1,6 @@
 cask "soundswitch" do
-  version "0.6.0"
-  sha256 "cf3f9d8a94d170c6d31f1d2502b7710a0b91e20b8e1dcb010dcef92114a5a1c0"
+  version "0.7.0"
+  sha256 "064b93e07fd5ba5ddcf7fea3f4fc1681b113db550c1dcdbff312f6641d25947b"
 
   url "https://k386.sub.jp/shared/api/dl.php?app=soundswitch&file=SoundSwitch-#{version}.dmg"
   name "SoundSwitch"
