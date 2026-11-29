@@ -23,7 +23,34 @@ brew install --cask whisper-local
 | `movie-metadata` | [Movie Metadata](https://k386.sub.jp/MovieMetadata/) — 映画や番組の情報を探して動画（MP4）に書き込む | macOS 14+・Apple シリコン |
 | `aimccap` | [AIMCCap](https://k386.sub.jp/AIMCCap/) — SwitchBot AIマインドクリップの録音を Mac に保存（非公式） | macOS 14+・Apple シリコン |
 
-どのアプリも Apple の公証を受けた DMG を、公式サイト（k386.sub.jp）から取得します。
+どのアプリも Apple の公証を受けた DMG を、公式サイト（k386.sub.jp）から取得します。Mac でやりたいことから方法を比べるときは、[Mac の使い方の手引き](https://k386.sub.jp/howto/)をご覧ください。
+
+## English
+
+A Homebrew tap for [K386 Apps](https://k386.sub.jp/en/), free macOS apps by independent developer K386 (Japan). All apps are free, with no ads, no paid tiers and no account. Each cask downloads an Apple-notarized DMG from the official site, k386.sub.jp. Most app interfaces are in Japanese; every app has an English overview page.
+
+```sh
+brew tap kenji-miygauchi/apps
+brew install --cask whisper-local
+```
+
+| cask | App | Requires |
+|---|---|---|
+| `claudeck` | [ClauDeck](https://k386.sub.jp/ClauDeck/en/) — see Claude Code, Codex and Antigravity status on Elgato Stream Deck keys and approve with a key | macOS 13+, Apple silicon |
+| `maildeck` | [MailDeck](https://k386.sub.jp/MailDeck/en/) — keep Gmail, Calendar, Keep and Contacts of several Google accounts open at once | macOS 13+, Apple silicon |
+| `icrec` | [icRec](https://k386.sub.jp/icRec/en/) — import IC recorder and Voice Memos recordings, transcribe and summarize them on your Mac | macOS 14+ |
+| `whisper-local` | [Whisper Local](https://k386.sub.jp/whisper/en/) — on-device transcription and dictation; speak prompts to ChatGPT or Claude, cleaned up by Apple Intelligence | macOS 14+, Apple silicon |
+| `soundswitch` | [SoundSwitch](https://k386.sub.jp/SoundSwitch/en/) — switch speakers, headphones and microphones from the menu bar or with a keyboard shortcut | macOS 14+ |
+| `refocus` | [Refocus](https://k386.sub.jp/Refocus/en/) — eye-break reminders every 20 minutes | macOS 12+ |
+| `quotadesk` | [Quota Desk](https://k386.sub.jp/QuotaDesk/en/) — remaining Codex, Claude and Antigravity usage limits in desktop widgets | macOS 14+, Apple silicon |
+| `mouse-halo` | [Mouse Halo](https://k386.sub.jp/MouseHalo/en/) — a glowing ring around the mouse pointer and ripples on clicks | macOS 14+, Apple silicon |
+| `honyaku` | [Honyaku](https://k386.sub.jp/Honyaku/en/) — translate selected text or any area of the screen on your Mac with Apple's translation | macOS 15+, Apple silicon |
+| `kotobasync` | [KotobaSync](https://k386.sub.jp/KotobaSync/en/) — make Japanese subtitles for videos, from transcription to translation and review | macOS 15+, Apple silicon |
+| `picklio` | [Picklio](https://k386.sub.jp/Picklio/en/) — a player for watching and listening to YouTube, YouTube Music, TVer, ABEMA and radiko | macOS 14+, Apple silicon |
+| `movie-metadata` | [Movie Metadata](https://k386.sub.jp/MovieMetadata/en/) — look up film and show details and write them into your MP4 videos | macOS 14+, Apple silicon |
+| `aimccap` | [AIMCCap](https://k386.sub.jp/AIMCCap/en/) — save SwitchBot AI MindClip recordings to your Mac (unofficial) | macOS 14+, Apple silicon |
+
+To compare ways of getting things done on a Mac (built-in features, free apps and paid services), see the [Mac how-to guides](https://k386.sub.jp/howto/en/).
 
 ## 更新のしかた（管理者向け）
 
