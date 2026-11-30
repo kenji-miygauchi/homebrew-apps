@@ -1,6 +1,6 @@
 cask "icrec" do
-  version "0.3.0"
-  sha256 "ebcc47e3cb56b77f8e79d9d7b35af525ec1bf71300e5ecec1aa9b573fa3d42bf"
+  version "0.3.1"
+  sha256 "e8c97ecab2c18a3f66660af3ab6244c84ab0a06750b74d68de144f3fca9414cc"
 
   url "https://k386.sub.jp/shared/api/dl.php?app=icrec&file=icRec-#{version}.dmg"
   name "icRec"
