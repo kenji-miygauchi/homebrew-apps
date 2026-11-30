@@ -22,6 +22,7 @@ brew install --cask whisper-local
 | `picklio` | [Picklio](https://k386.sub.jp/Picklio/) — YouTube・YouTube Music・TVer・ABEMA・radiko を見る・聴くプレイヤー | macOS 14+・Apple シリコン |
 | `movie-metadata` | [Movie Metadata](https://k386.sub.jp/MovieMetadata/) — 映画や番組の情報を探して動画（MP4）に書き込む | macOS 14+・Apple シリコン |
 | `aimccap` | [AIMCCap](https://k386.sub.jp/AIMCCap/) — SwitchBot AIマインドクリップの録音を Mac に保存（非公式） | macOS 14+・Apple シリコン |
+| `screenreader` | [ScreenReader](https://k386.sub.jp/ScreenReader/) — 画面の範囲を囲んで、その中の文字を読み上げ | macOS 14+・Apple シリコン |
 
 どのアプリも Apple の公証を受けた DMG を、公式サイト（k386.sub.jp）から取得します。Mac でやりたいことから方法を比べるときは、[Mac の使い方の手引き](https://k386.sub.jp/howto/)をご覧ください。
 
@@ -49,6 +50,7 @@ brew install --cask whisper-local
 | `picklio` | [Picklio](https://k386.sub.jp/Picklio/en/) — a player for watching and listening to YouTube, YouTube Music, TVer, ABEMA and radiko | macOS 14+, Apple silicon |
 | `movie-metadata` | [Movie Metadata](https://k386.sub.jp/MovieMetadata/en/) — look up film and show details and write them into your MP4 videos | macOS 14+, Apple silicon |
 | `aimccap` | [AIMCCap](https://k386.sub.jp/AIMCCap/en/) — save SwitchBot AI MindClip recordings to your Mac (unofficial) | macOS 14+, Apple silicon |
+| `screenreader` | [ScreenReader](https://k386.sub.jp/ScreenReader/en/) — box an area of the screen and hear its text read aloud | macOS 14+, Apple silicon |
 
 To compare ways of getting things done on a Mac (built-in features, free apps and paid services), see the [Mac how-to guides](https://k386.sub.jp/howto/en/).
 
