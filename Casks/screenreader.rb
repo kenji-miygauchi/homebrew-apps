@@ -1,6 +1,6 @@
 cask "screenreader" do
-  version "1.0.0"
-  sha256 "822ba9f198ad0bae5c9e75afe67df22ae001712302eaa046f9cb2fc99a916a9c"
+  version "1.1.0"
+  sha256 "068dd85ebc0dca13898b943889aa9466ec7ea8211ee982b8ea05e565dabd9fea"
 
   url "https://k386.sub.jp/shared/api/dl.php?app=screenreader&file=ScreenReader-#{version}.dmg"
   name "ScreenReader"
