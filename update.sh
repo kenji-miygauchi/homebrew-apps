@@ -28,4 +28,5 @@ picklio Picklio Picklio-VERSION.dmg
 movie-metadata MovieMetadata MovieMetadata-VERSION.dmg
 aimccap AIMCCap AIMCCap-VERSION.dmg
 screenreader ScreenReader ScreenReader-VERSION.dmg
+scwcap SCWCap SCWCap-VERSION.dmg
 LIST
