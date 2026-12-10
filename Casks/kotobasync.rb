@@ -1,6 +1,6 @@
 cask "kotobasync" do
-  version "1.2.96"
-  sha256 "96f6f6727ded0901c654c39f3c0b86be17593ffc7b335bc8cc18eb8eacfc07d8"
+  version "1.2.97"
+  sha256 "b85f720bc8bc3da4b84c605f0e3f5aed8093d06fed3b5f95db78fa91c127a9d4"
 
   url "https://k386.sub.jp/shared/api/dl.php?app=kotobasync&file=KotobaSync-#{version}.dmg"
   name "ことばシンク"
