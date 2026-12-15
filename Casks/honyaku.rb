@@ -1,6 +1,6 @@
 cask "honyaku" do
-  version "0.4.0"
-  sha256 "d3ba7f2e2a1c47cfde119812ee0a66952eb6eeb64be822604e9ec21aff769932"
+  version "0.4.1"
+  sha256 "e0c10f56f822477dc6a8b6fc11219b8323be6e7b4fab794578b344a89a1b7fe6"
 
   url "https://k386.sub.jp/shared/api/dl.php?app=honyaku&file=Honyaku-#{version}.dmg"
   name "Honyaku"
