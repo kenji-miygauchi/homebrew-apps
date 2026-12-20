@@ -1,6 +1,6 @@
 cask "musicdeck" do
-  version "0.10.1"
-  sha256 "da17f8230d2a98247917079239dd4017c60c3be6d4e203fe37c0061852500184"
+  version "0.10.2"
+  sha256 "4a5bd51d6f506d4e83b3b58a40d21741ff4f82d4a27376dde9133498e9b6b412"
 
   url "https://k386.sub.jp/shared/api/dl.php?app=musicdeck&file=MusicDeck-#{version}.dmg"
   name "MusicDeck"
