@@ -56,7 +56,7 @@ brew install --cask whisper-local
 | `screenreader` | [ScreenReader](https://k386.sub.jp/ScreenReader/en/) — box an area of the screen and hear its text read aloud | macOS 14+, Apple silicon |
 | `scwcap` | [SCWCap](https://k386.sub.jp/SCWCap/en/) — save Anker soundcore Work recordings to your Mac (unofficial) | macOS 14+, Apple silicon |
 | `musicdeck` | [MusicDeck](https://k386.sub.jp/MusicDeck/en/) — make music from words with ACE Music on your Mac | macOS 15+, Apple silicon |
-| `screencap` | [ScreenCap](https://k386.sub.jp/ScreenCap/en/) — record the screen with automatic zooms on your clicks (Japanese interface) | macOS 15+, Apple silicon |
+| `screencap` | [ScreenCap](https://k386.sub.jp/ScreenCap/en/) — record the screen with automatic zooms on your clicks | macOS 15+, Apple silicon |
 
 To compare ways of getting things done on a Mac (built-in features, free apps and paid services), see the [Mac how-to guides](https://k386.sub.jp/howto/en/).
 
