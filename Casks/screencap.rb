@@ -1,6 +1,6 @@
 cask "screencap" do
-  version "0.19.0"
-  sha256 "54af56e4c917fbb2859f7dbd6947fa56e4dedd9d86401cab0bbe34d8878da24f"
+  version "0.20.0"
+  sha256 "6dc56b5072c8c565f181cf16fa6fbc02adcdccf61db5f160801bf3e52e875363"
 
   url "https://k386.sub.jp/shared/api/dl.php?app=screencap&file=ScreenCap-#{version}.dmg"
   name "ScreenCap"
