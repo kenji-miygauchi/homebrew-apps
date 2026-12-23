@@ -30,4 +30,5 @@ aimccap AIMCCap AIMCCap-VERSION.dmg
 screenreader ScreenReader ScreenReader-VERSION.dmg
 scwcap SCWCap SCWCap-VERSION.dmg
 musicdeck MusicDeck MusicDeck-VERSION.dmg
+screencap ScreenCap ScreenCap-VERSION.dmg
 LIST
