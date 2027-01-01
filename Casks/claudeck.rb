@@ -1,6 +1,6 @@
 cask "claudeck" do
-  version "2.0.4"
-  sha256 "05ce82cb5b69e72398172333c4544c57256fc1fd161ecb40394292f75bda9c7b"
+  version "2.0.5"
+  sha256 "eaf3f621b5f653b8aec19a24fb68c5e0ef4bbf4ebbb8c54a357d051eb04efbc3"
 
   url "https://k386.sub.jp/shared/api/dl.php?app=claudeck&file=ClauDeck-#{version}.dmg"
   name "ClauDeck"

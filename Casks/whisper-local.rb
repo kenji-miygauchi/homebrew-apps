@@ -1,6 +1,6 @@
 cask "whisper-local" do
-  version "0.4.2"
-  sha256 "d7804a024ae1b120520a4bc7c546bcdba1e53667da61dcf1f17c0ea1432a6f08"
+  version "0.4.3"
+  sha256 "0169263ef12fd6b31b6eed2c408a3bb498784355c48516b039bc1d4bdaa1fac1"
 
   url "https://k386.sub.jp/shared/api/dl.php?app=whisper&file=Whisper-Local-#{version}.dmg"
   name "Whisper Local"
