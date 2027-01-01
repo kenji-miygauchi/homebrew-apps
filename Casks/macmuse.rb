@@ -1,6 +1,6 @@
 cask "macmuse" do
-  version "0.1.4"
-  sha256 "52ed15454c5024a51d659d7a0af711522255c0389123baca242e739a5172ca5c"
+  version "0.1.5"
+  sha256 "78217694e1dcbc080e7dba1e59c9284a8a73fd9c4c041e275cd0f06c62422c88"
 
   url "https://k386.sub.jp/shared/api/dl.php?app=macmuse&file=MacMuse-#{version}.dmg"
   name "MacMuse"
