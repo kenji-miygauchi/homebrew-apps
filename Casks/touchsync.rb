@@ -1,6 +1,6 @@
 cask "touchsync" do
-  version "0.5"
-  sha256 "745c566d112493ffc1a4da7ac85706630eb0e71ad0cbccda48c4ee422c0f3555"
+  version "0.6"
+  sha256 "1b80b33b6a0bd5471611298ad5ea8789979971860dee21d9d47176e5845d8e26"
 
   url "https://k386.sub.jp/shared/api/dl.php?app=touchsync&file=TouchSync-#{version}.dmg"
   name "TouchSync"
