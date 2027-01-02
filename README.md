@@ -27,6 +27,7 @@ brew install --cask whisper-local
 | `musicdeck` | [MusicDeck](https://k386.sub.jp/MusicDeck/) — 言葉から、Mac の中の ACE Music で曲を作る | macOS 15+・Apple シリコン |
 | `screencap` | [ScreenCap](https://k386.sub.jp/ScreenCap/) — 画面を録画し、クリックに合わせて自動ズーム | macOS 15+・Apple シリコン |
 | `macmuse` | [MacMuse](https://k386.sub.jp/MacMuse/) — 自分のミューズと、クリックか呼びかけですぐ声で話す（非公式） | macOS 14+・Apple シリコン |
+| `touchsync` | [TouchSync](https://k386.sub.jp/TouchSync/) — 外付けタッチディスプレイの操作を、触れた画面に合わせる | macOS 13+・Apple シリコン |
 
 どのアプリも Apple の公証を受けた DMG を、公式サイト（k386.sub.jp）から取得します。Mac でやりたいことから方法を比べるときは、[Mac の使い方の手引き](https://k386.sub.jp/howto/)をご覧ください。
 
@@ -59,6 +60,7 @@ brew install --cask whisper-local
 | `musicdeck` | [MusicDeck](https://k386.sub.jp/MusicDeck/en/) — make music from words with ACE Music on your Mac | macOS 15+, Apple silicon |
 | `screencap` | [ScreenCap](https://k386.sub.jp/ScreenCap/en/) — record the screen with automatic zooms on your clicks | macOS 15+, Apple silicon |
 | `macmuse` | [MacMuse](https://k386.sub.jp/MacMuse/en/) — talk with your own Muse by voice, with a click or a phrase (unofficial) | macOS 14+, Apple silicon |
+| `touchsync` | [TouchSync](https://k386.sub.jp/TouchSync/en/) — make a USB touch display control the screen you touch (interface in Japanese) | macOS 13+, Apple silicon |
 
 To compare ways of getting things done on a Mac (built-in features, free apps and paid services), see the [Mac how-to guides](https://k386.sub.jp/howto/en/).
 

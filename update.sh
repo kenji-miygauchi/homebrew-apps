@@ -32,4 +32,5 @@ scwcap SCWCap SCWCap-VERSION.dmg
 musicdeck MusicDeck MusicDeck-VERSION.dmg
 screencap ScreenCap ScreenCap-VERSION.dmg
 macmuse MacMuse MacMuse-VERSION.dmg
+touchsync TouchSync TouchSync-VERSION.dmg
 LIST
